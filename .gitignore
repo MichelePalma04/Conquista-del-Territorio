@@ -1,0 +1,8 @@
+# File oggetto e binari compilati
+*.o
+server_app
+client_app
+
+# Dati runtime (manteniamo solo data/.gitkeep)
+data/server.log
+data/users.txt
