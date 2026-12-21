@@ -1,5 +1,3 @@
-#define _POSIX_C_SOURCE 200809L
-
 #include "client_list.h"
 
 #include <stdio.h>
