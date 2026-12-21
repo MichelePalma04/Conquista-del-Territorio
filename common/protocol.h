@@ -16,7 +16,7 @@
 
 #define CELL_WALL '~'
 #define CELL_EMPTY ' '
-#define CELL_OUT_OF_BOUNDS 'X'
+#define CELL_OUT_OF_BOUNDS '@'
 
 //Tipi di messaggi (1 byte)
 typedef enum {
