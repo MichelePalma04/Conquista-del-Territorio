@@ -1,5 +1,6 @@
+
 CC      = gcc
-CFLAGS  = -std=c11 -Wall -Wextra -O2 -pthread -Icommon
+CFLAGS  = -std=c11 -D_POSIX_C_SOURCE=200809L -Wall -Wextra -O2 -pthread -Icommon
 LDFLAGS = -pthread
 
 SERVER_BIN = server_app
